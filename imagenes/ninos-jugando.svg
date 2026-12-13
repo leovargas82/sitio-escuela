@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="titulo">
+  <title id="titulo">Dos niños felices jugando con una pelota en el pasto, en un día soleado</title>
+
+  <!-- Cielo -->
+  <rect width="600" height="400" rx="24" fill="#D6E8F7"/>
+  <!-- Sol -->
+  <circle cx="520" cy="70" r="40" fill="#FFE08A"/>
+  <!-- Nubes -->
+  <g fill="#FFFFFF">
+    <ellipse cx="110" cy="75" rx="50" ry="22"/>
+    <ellipse cx="140" cy="60" rx="32" ry="22"/>
+    <ellipse cx="330" cy="55" rx="40" ry="16"/>
+  </g>
+  <!-- Pasto -->
+  <path d="M0 300 Q300 260 600 300 V376 Q600 400 576 400 H24 Q0 400 0 376 Z" fill="#CDEAC0"/>
+  <!-- Flores -->
+  <g>
+    <circle cx="60" cy="350" r="8" fill="#F6C6D0"/>
+    <circle cx="100" cy="370" r="7" fill="#FFE08A"/>
+    <circle cx="530" cy="345" r="8" fill="#DCD3F2"/>
+    <circle cx="560" cy="372" r="7" fill="#F6C6D0"/>
+  </g>
+
+  <!-- Niña (izquierda) -->
+  <g stroke-linecap="round">
+    <line x1="178" y1="280" x2="172" y2="328" stroke="#5B7DB1" stroke-width="13"/>
+    <line x1="202" y1="280" x2="208" y2="328" stroke="#5B7DB1" stroke-width="13"/>
+    <ellipse cx="168" cy="332" rx="13" ry="7" fill="#0B2545"/>
+    <ellipse cx="212" cy="332" rx="13" ry="7" fill="#0B2545"/>
+    <rect x="162" y="205" width="56" height="85" rx="22" fill="#F6C6D0"/>
+    <line x1="166" y1="222" x2="140" y2="268" stroke="#F1C27D" stroke-width="12"/>
+    <line x1="214" y1="222" x2="246" y2="184" stroke="#F1C27D" stroke-width="12"/>
+    <circle cx="190" cy="170" r="32" fill="#F1C27D"/>
+    <circle cx="152" cy="160" r="12" fill="#6B4226"/>
+    <circle cx="228" cy="160" r="12" fill="#6B4226"/>
+    <path d="M158 165 Q160 128 190 128 Q220 128 222 165 Q212 145 190 146 Q168 145 158 165 Z" fill="#6B4226"/>
+    <circle cx="179" cy="168" r="4" fill="#0B2545"/>
+    <circle cx="201" cy="168" r="4" fill="#0B2545"/>
+    <circle cx="170" cy="182" r="6" fill="#F7A9A0" opacity="0.7"/>
+    <circle cx="210" cy="182" r="6" fill="#F7A9A0" opacity="0.7"/>
+    <path d="M178 182 Q190 194 202 182" stroke="#0B2545" stroke-width="4" fill="none"/>
+  </g>
+
+  <!-- Pelota en el aire -->
+  <circle cx="300" cy="140" r="26" fill="#F2A900"/>
+  <path d="M274 140 Q300 122 326 140" stroke="#FFFFFF" stroke-width="5" fill="none"/>
+  <path d="M300 114 Q314 140 300 166" stroke="#FFFFFF" stroke-width="5" fill="none"/>
+  <!-- Líneas de movimiento -->
+  <g stroke="#2E6DA4" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.6">
+    <path d="M255 115 Q262 105 270 102"/>
+    <path d="M250 135 Q256 128 264 126"/>
+  </g>
+
+  <!-- Niño (derecha) -->
+  <g stroke-linecap="round">
+    <line x1="398" y1="275" x2="388" y2="323" stroke="#3E5C8A" stroke-width="13"/>
+    <line x1="422" y1="275" x2="432" y2="323" stroke="#3E5C8A" stroke-width="13"/>
+    <ellipse cx="384" cy="327" rx="13" ry="7" fill="#0B2545"/>
+    <ellipse cx="436" cy="327" rx="13" ry="7" fill="#0B2545"/>
+    <rect x="382" y="200" width="56" height="85" rx="22" fill="#9CC3E6"/>
+    <line x1="386" y1="218" x2="356" y2="176" stroke="#8D5524" stroke-width="12"/>
+    <line x1="434" y1="218" x2="462" y2="178" stroke="#8D5524" stroke-width="12"/>
+    <g fill="#2B1B10">
+      <circle cx="386" cy="148" r="14"/>
+      <circle cx="400" cy="138" r="15"/>
+      <circle cx="420" cy="138" r="15"/>
+      <circle cx="434" cy="149" r="14"/>
+    </g>
+    <circle cx="410" cy="165" r="32" fill="#8D5524"/>
+    <circle cx="399" cy="163" r="4" fill="#0B2545"/>
+    <circle cx="421" cy="163" r="4" fill="#0B2545"/>
+    <circle cx="390" cy="177" r="6" fill="#F7A9A0" opacity="0.6"/>
+    <circle cx="430" cy="177" r="6" fill="#F7A9A0" opacity="0.6"/>
+    <path d="M398 177 Q410 189 422 177" stroke="#0B2545" stroke-width="4" fill="none"/>
+  </g>
+</svg>

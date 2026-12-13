@@ -1,0 +1,4 @@
+# Archivos que Git debe ignorar (no se guardan en el historial)
+
+# Archivo oculto que crea el Mac en cada carpeta
+.DS_Store

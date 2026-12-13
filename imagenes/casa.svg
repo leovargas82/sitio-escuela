@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="titulo">
+  <title id="titulo">Una casa acogedora con un corazón en el techo, un árbol al lado y el sol brillando</title>
+
+  <!-- Cielo -->
+  <rect width="600" height="400" rx="24" fill="#D6E8F7"/>
+  <!-- Sol -->
+  <circle cx="90" cy="80" r="40" fill="#FFE08A"/>
+  <!-- Nube -->
+  <g fill="#FFFFFF">
+    <ellipse cx="480" cy="70" rx="50" ry="20"/>
+    <ellipse cx="505" cy="56" rx="30" ry="20"/>
+  </g>
+  <!-- Pasto -->
+  <path d="M0 320 Q300 300 600 320 V376 Q600 400 576 400 H24 Q0 400 0 376 Z" fill="#CDEAC0"/>
+
+  <!-- Árbol -->
+  <rect x="470" y="230" width="20" height="95" rx="6" fill="#A9785A"/>
+  <g fill="#A8D5A2">
+    <circle cx="480" cy="205" r="45"/>
+    <circle cx="452" cy="235" r="30"/>
+    <circle cx="508" cy="235" r="30"/>
+  </g>
+
+  <!-- Chimenea -->
+  <rect x="360" y="110" width="30" height="60" fill="#F4A7A0" stroke="#0B2545" stroke-width="4"/>
+  <!-- Cuerpo de la casa -->
+  <rect x="170" y="180" width="240" height="150" rx="8" fill="#FDF3E1" stroke="#0B2545" stroke-width="4"/>
+  <!-- Techo -->
+  <path d="M150 190 L290 90 L430 190 Z" fill="#F4A7A0" stroke="#0B2545" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Corazón en el techo -->
+  <path d="M290 172 C260 150 260 122 279 122 C285 122 290 128 290 133 C290 128 295 122 301 122 C320 122 320 150 290 172 Z" fill="#F6C6D0" stroke="#0B2545" stroke-width="3"/>
+
+  <!-- Ventanas -->
+  <g stroke="#0B2545" stroke-width="4">
+    <rect x="195" y="210" width="55" height="48" rx="6" fill="#FFE9A8"/>
+    <line x1="222" y1="210" x2="222" y2="258"/>
+    <line x1="195" y1="234" x2="250" y2="234"/>
+    <rect x="330" y="210" width="55" height="48" rx="6" fill="#FFE9A8"/>
+    <line x1="357" y1="210" x2="357" y2="258"/>
+    <line x1="330" y1="234" x2="385" y2="234"/>
+  </g>
+  <!-- Puerta -->
+  <path d="M265 330 V270 Q265 245 290 245 Q315 245 315 270 V330 Z" fill="#2E6DA4" stroke="#0B2545" stroke-width="4"/>
+  <circle cx="304" cy="292" r="5" fill="#F2A900"/>
+  <!-- Caminito -->
+  <path d="M268 332 H312 L330 395 H250 Z" fill="#EBD9B8"/>
+
+  <!-- Flores -->
+  <g>
+    <circle cx="190" cy="345" r="9" fill="#F6C6D0"/>
+    <circle cx="215" cy="352" r="8" fill="#FFE08A"/>
+    <circle cx="370" cy="345" r="9" fill="#DCD3F2"/>
+    <circle cx="395" cy="352" r="8" fill="#F6C6D0"/>
+  </g>
+</svg>

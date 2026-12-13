@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Equipo | Escuela de Lenguaje Todos los Santos</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- ===== MENÚ (es igual en todas las páginas) ===== -->
+  <header>
+    <p class="nombre-escuela">Escuela de Lenguaje Todos los Santos</p>
+    <nav aria-label="Menú principal">
+      <!-- En el celular, el menú se esconde detrás del botón de tres rayitas.
+           <details> abre y cierra solo, sin programación extra. -->
+      <details class="menu">
+        <summary>
+          <span class="rayitas" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="texto-abrir">Menú</span><span class="texto-cerrar">Cerrar</span>
+        </summary>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="que-hacemos.html">Qué hacemos</a></li>
+        <li><a href="equipo.html" aria-current="page">Equipo</a></li>
+        <li><a href="admision.html">Admisión</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+      </details>
+    </nav>
+  </header>
+
+  <!-- ===== CONTENIDO DE ESTA PÁGINA ===== -->
+  <main id="contenido">
+    <h1>Nuestro equipo</h1>
+    <p>
+      Somos profesionales que acompañan a cada niño y niña con cariño y
+      dedicación.
+    </p>
+
+    <!-- CÓMO AGREGAR UNA PERSONA:
+         Copia una caja completa (desde <div class="caja"> hasta </div>)
+         y cambia el nombre y el cargo.
+
+         Para poner una FOTO, guárdala en la carpeta del sitio y agrega
+         esta línea dentro de la caja:
+         <img src="nombre-de-la-foto.jpg" alt="Foto de María Pérez, fonoaudióloga, sonriendo">
+         El texto de "alt" describe la foto para personas que no pueden verla. -->
+
+    <div class="caja">
+      <h2 class="pendiente">[Pendiente: nombre]</h2>
+      <p>Directora</p>
+    </div>
+
+    <div class="caja">
+      <h2 class="pendiente">[Pendiente: nombre]</h2>
+      <p>Fonoaudióloga</p>
+    </div>
+
+    <div class="caja">
+      <h2 class="pendiente">[Pendiente: nombre]</h2>
+      <p>Educadora diferencial</p>
+    </div>
+  </main>
+
+  <!-- ===== PIE DE PÁGINA (es igual en todas las páginas) ===== -->
+  <footer>
+    <p><strong>Escuela de Lenguaje Todos los Santos</strong></p>
+    <p>Av. Las Nieves Oriente 0700, Puente Alto</p>
+    <p>Teléfono y WhatsApp: <a href="tel:+56994502092">+56 9 9450 2092</a></p>
+    <p>Jornada mañana 8:15 a 12:00 · Jornada tarde 13:30 a 17:00</p>
+    <p><a href="contacto.html">Ver datos de contacto</a></p>
+  </footer>
+</body>
+</html>

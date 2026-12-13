@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | Escuela de Lenguaje Todos los Santos</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- ===== MENÚ (es igual en todas las páginas) ===== -->
+  <header>
+    <p class="nombre-escuela">Escuela de Lenguaje Todos los Santos</p>
+    <nav aria-label="Menú principal">
+      <!-- En el celular, el menú se esconde detrás del botón de tres rayitas.
+           <details> abre y cierra solo, sin programación extra. -->
+      <details class="menu">
+        <summary>
+          <span class="rayitas" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="texto-abrir">Menú</span><span class="texto-cerrar">Cerrar</span>
+        </summary>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="que-hacemos.html">Qué hacemos</a></li>
+        <li><a href="equipo.html">Equipo</a></li>
+        <li><a href="admision.html">Admisión</a></li>
+        <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+      </ul>
+      </details>
+    </nav>
+  </header>
+
+  <!-- ===== CONTENIDO DE ESTA PÁGINA ===== -->
+  <main id="contenido">
+    <h1>Contacto</h1>
+    <p>Estamos para ayudarte. Puedes visitarnos, llamarnos o escribirnos.</p>
+
+    <h2>Llámanos o escríbenos</h2>
+    <div class="caja">
+      <!-- NÚMERO DE TELÉFONO: si cambia, hay que cambiarlo en 3 lugares:
+             1. El texto de aquí abajo (lo que ven las familias).
+             2. El botón "Llamar":   tel:+56994502092
+             3. El botón "WhatsApp": wa.me/56994502092
+           En los botones va sin espacios ni signos. -->
+      <p>Teléfono y WhatsApp: <a href="tel:+56994502092">+56 9 9450 2092</a></p>
+
+      <!-- Botón para llamar: en el celular abre directo la llamada -->
+      <a class="boton boton-icono" href="tel:+56994502092">
+        <svg class="icono" viewBox="0 0 24 24" aria-hidden="true">
+          <path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/>
+        </svg>
+        Llamar
+      </a>
+
+      <!-- Botón de WhatsApp: abre una conversación con un mensaje ya escrito -->
+      <a class="boton boton-icono boton-whatsapp"
+         href="https://wa.me/56994502092?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20Escuela%20de%20Lenguaje%20Todos%20los%20Santos">
+        <svg class="icono" viewBox="0 0 24 24" aria-hidden="true">
+          <path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 2a8 8 0 1 1-4.1 14.9l-.3-.2-2.8.7.7-2.7-.2-.3A8 8 0 0 1 12 4z"/>
+        </svg>
+        WhatsApp
+      </a>
+    </div>
+
+    <h2>Dirección</h2>
+    <div class="caja">
+      Av. Las Nieves Oriente 0700<br>
+      Comuna de Puente Alto
+    </div>
+
+    <!-- MAPA DE GOOGLE MAPS:
+         Busca la dirección escrita después de "q=".
+         (los espacios se escriben con el signo +)
+         Si la dirección cambia, cámbiala en los DOS lugares:
+         el mapa y el botón "Cómo llegar". -->
+    <iframe class="mapa"
+            src="https://www.google.com/maps?q=Av.+Las+Nieves+Oriente+0700,+Puente+Alto,+Chile&amp;output=embed"
+            title="Mapa de Google con la ubicación de la escuela en Av. Las Nieves Oriente 0700, Puente Alto"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+    <a class="boton" href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Las+Nieves+Oriente+0700,+Puente+Alto,+Chile">
+      Cómo llegar
+    </a>
+
+    <h2>Correo</h2>
+    <div class="caja">
+      <!-- Al tocar el correo se abre el programa de correo para escribirnos -->
+      <a href="mailto:leovargas82@gmail.com">leovargas82@gmail.com</a>
+    </div>
+
+    <h2>Horarios</h2>
+    <div class="caja"><strong>Jornada de mañana:</strong> 8:15 a 12:00 horas</div>
+    <div class="caja"><strong>Jornada de tarde:</strong> 13:30 a 17:00 horas</div>
+  </main>
+
+  <!-- ===== PIE DE PÁGINA (es igual en todas las páginas) ===== -->
+  <footer>
+    <p><strong>Escuela de Lenguaje Todos los Santos</strong></p>
+    <p>Av. Las Nieves Oriente 0700, Puente Alto</p>
+    <p>Teléfono y WhatsApp: <a href="tel:+56994502092">+56 9 9450 2092</a></p>
+    <p>Jornada mañana 8:15 a 12:00 · Jornada tarde 13:30 a 17:00</p>
+  </footer>
+</body>
+</html>

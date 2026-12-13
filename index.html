@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Información para el navegador (no se ve en la página) -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio | Escuela de Lenguaje Todos los Santos</title>
+  <!-- Aquí se conecta la hoja de estilos que comparten todas las páginas -->
+  <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- ===== MENÚ (es igual en todas las páginas) =====
+       Si agregas una página, copia el enlace nuevo en las 6 páginas.
+       aria-current="page" marca la página donde estás. -->
+  <header>
+    <p class="nombre-escuela">Escuela de Lenguaje Todos los Santos</p>
+    <nav aria-label="Menú principal">
+      <!-- En el celular, el menú se esconde detrás del botón de tres rayitas.
+           <details> abre y cierra solo, sin programación extra. -->
+      <details class="menu">
+        <summary>
+          <span class="rayitas" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="texto-abrir">Menú</span><span class="texto-cerrar">Cerrar</span>
+        </summary>
+      <ul>
+        <li><a href="index.html" aria-current="page">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="que-hacemos.html">Qué hacemos</a></li>
+        <li><a href="equipo.html">Equipo</a></li>
+        <li><a href="admision.html">Admisión</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+      </details>
+    </nav>
+  </header>
+
+  <!-- ===== CONTENIDO DE ESTA PÁGINA ===== -->
+  <main id="contenido">
+    <h1>¡Bienvenidos!</h1>
+    <p class="subtitulo">Acompañamos a niños y niñas a comunicarse con confianza</p>
+
+    <!-- Ilustración. El texto de "alt" describe la imagen para quien no puede verla -->
+    <img class="ilustracion" src="imagenes/ninos-jugando.svg"
+         alt="Dibujo de dos niños felices jugando con una pelota en el pasto, en un día soleado">
+
+    <p>
+      Somos una escuela de lenguaje que acompaña a cada estudiante con respeto,
+      paciencia y cariño. Trabajamos junto a las familias para que cada niño y
+      niña se sienta seguro, feliz e incluido.
+    </p>
+
+    <h2>¿A quién atendemos?</h2>
+    <p>
+      Atendemos a niños y niñas de <strong>3 años a 5 años y 6 meses</strong>
+      con trastornos del lenguaje.
+    </p>
+
+    <h2>Nuestras jornadas</h2>
+    <div class="caja"><strong>Mañana:</strong> 8:15 a 12:00 horas</div>
+    <div class="caja"><strong>Tarde:</strong> 13:30 a 17:00 horas</div>
+
+    <h2>¿Quieres que tu hijo o hija sea parte de la escuela?</h2>
+    <a class="boton" href="admision.html">Cómo postular</a>
+    <a class="boton" href="contacto.html">Contáctanos</a>
+  </main>
+
+  <!-- ===== PIE DE PÁGINA (es igual en todas las páginas) ===== -->
+  <footer>
+    <p><strong>Escuela de Lenguaje Todos los Santos</strong></p>
+    <p>Av. Las Nieves Oriente 0700, Puente Alto</p>
+    <p>Teléfono y WhatsApp: <a href="tel:+56994502092">+56 9 9450 2092</a></p>
+    <p>Jornada mañana 8:15 a 12:00 · Jornada tarde 13:30 a 17:00</p>
+    <p><a href="contacto.html">Ver datos de contacto</a></p>
+  </footer>
+</body>
+</html>

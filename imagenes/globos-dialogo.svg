@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="titulo">
+  <title id="titulo">Dos niños conversando. Sobre ellos hay globos de diálogo que dicen "¡Hola!" y "A B C"</title>
+
+  <!-- Fondo -->
+  <rect width="600" height="400" rx="24" fill="#EAF3FB"/>
+
+  <!-- Estrellitas decorativas -->
+  <g fill="#FFE08A">
+    <circle cx="300" cy="60" r="8"/>
+    <circle cx="320" cy="230" r="6"/>
+    <circle cx="285" cy="150" r="5"/>
+  </g>
+
+  <!-- Globo de diálogo 1 (izquierda) -->
+  <path d="M70 40 H240 Q270 40 270 70 V130 Q270 160 240 160 H150 L100 205 L112 160 H70 Q40 160 40 130 V70 Q40 40 70 40 Z"
+        fill="#FFFFFF" stroke="#2E6DA4" stroke-width="5" stroke-linejoin="round"/>
+  <text x="155" y="116" text-anchor="middle" font-family="Arial, Verdana, sans-serif" font-size="46" font-weight="bold" fill="#0B2545">¡Hola!</text>
+
+  <!-- Globo de diálogo 2 (derecha) -->
+  <path d="M360 70 H530 Q560 70 560 100 V160 Q560 190 530 190 H505 L492 238 L455 190 H360 Q330 190 330 160 V100 Q330 70 360 70 Z"
+        fill="#FFF4D6" stroke="#F2A900" stroke-width="5" stroke-linejoin="round"/>
+  <text x="445" y="146" text-anchor="middle" font-family="Arial, Verdana, sans-serif" font-size="44" font-weight="bold" fill="#0B2545">A B C</text>
+
+  <!-- Niña (izquierda) -->
+  <path d="M40 400 Q40 348 110 348 Q180 348 180 400 Z" fill="#CDEAC0"/>
+  <circle cx="110" cy="298" r="50" fill="#FFDBAC"/>
+  <path d="M60 295 Q60 245 110 245 Q160 245 160 295 Q150 266 110 268 Q70 266 60 295 Z" fill="#C9852C"/>
+  <circle cx="94" cy="296" r="5" fill="#0B2545"/>
+  <circle cx="126" cy="296" r="5" fill="#0B2545"/>
+  <circle cx="82" cy="314" r="8" fill="#F7A9A0" opacity="0.6"/>
+  <circle cx="138" cy="314" r="8" fill="#F7A9A0" opacity="0.6"/>
+  <!-- Boca abierta: está hablando -->
+  <ellipse cx="110" cy="322" rx="10" ry="8" fill="#0B2545"/>
+
+  <!-- Niño (derecha) -->
+  <path d="M420 400 Q420 358 490 358 Q560 358 560 400 Z" fill="#F6C6D0"/>
+  <g fill="#2B1B10">
+    <circle cx="452" cy="285" r="20"/>
+    <circle cx="475" cy="268" r="22"/>
+    <circle cx="505" cy="268" r="22"/>
+    <circle cx="528" cy="285" r="20"/>
+  </g>
+  <circle cx="490" cy="310" r="50" fill="#C68642"/>
+  <circle cx="474" cy="306" r="5" fill="#0B2545"/>
+  <circle cx="506" cy="306" r="5" fill="#0B2545"/>
+  <circle cx="462" cy="324" r="8" fill="#F7A9A0" opacity="0.6"/>
+  <circle cx="518" cy="324" r="8" fill="#F7A9A0" opacity="0.6"/>
+  <path d="M474 326 Q490 342 506 326" stroke="#0B2545" stroke-width="5" stroke-linecap="round" fill="none"/>
+</svg>

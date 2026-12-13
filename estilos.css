@@ -1,0 +1,345 @@
+/* =========================================================
+   ESTILOS DEL SITIO — Escuela de Lenguaje Todos los Santos
+   Este archivo lo usan TODAS las páginas.
+   Si cambias algo aquí, cambia en todo el sitio.
+   ========================================================= */
+
+/* ---------- Colores del sitio (cámbialos aquí) ---------- */
+:root {
+  --azul-suave: #D6E8F7;   /* Fondos suaves */
+  --azul-medio: #255C92;   /* Botones y enlaces (se lee bien sobre blanco y celeste) */
+  --azul-oscuro: #0B2545;  /* Títulos, textos destacados y borde del teclado */
+  --amarillo: #F2A900;     /* Detalles y borde del teclado en fondos oscuros */
+  --texto: #1A1A1A;        /* Texto casi negro: muy buen contraste */
+  --blanco: #FFFFFF;
+}
+
+/* ---------- Página en general ---------- */
+body {
+  background-color: var(--blanco);
+  color: var(--texto);
+  font-family: Arial, Verdana, sans-serif; /* Letra clara y fácil de leer */
+  /* Letra grande. Usamos "rem" en vez de "px": así la letra crece
+     si la persona configuró letra más grande en su celular o navegador.
+     1rem = 16px normalmente, así que 1.375rem = 22px. */
+  font-size: 1.375rem;
+  line-height: 1.6;                        /* Más espacio entre líneas */
+  margin: 0;
+}
+
+/* Imágenes: nunca más anchas que la pantalla */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Ilustraciones grandes de cada página (carpeta "imagenes") */
+.ilustracion {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  margin: 20px auto;     /* Centrada */
+  border-radius: 24px;
+}
+
+/* Enlaces dentro del texto */
+a {
+  color: var(--azul-medio);
+}
+
+/* Borde que muestra dónde estás al navegar con el teclado (tecla Tab).
+   Es azul oscuro para que se vea bien sobre blanco y sobre celeste. */
+a:focus-visible,
+summary:focus-visible,
+iframe:focus-visible {
+  outline: 4px solid var(--azul-oscuro);
+  outline-offset: 4px;
+}
+
+/* En el pie de página el fondo es oscuro, así que ahí el borde es amarillo */
+footer a:focus-visible {
+  outline-color: var(--amarillo);
+}
+
+/* ---------- Enlace "Saltar al contenido" ----------
+   Está escondido y aparece solo al usar el teclado (tecla Tab).
+   Ayuda a personas que no usan el mouse. */
+.saltar {
+  position: absolute;
+  left: -9999px;
+}
+.saltar:focus {
+  left: 10px;
+  top: 10px;
+  background: var(--amarillo);
+  color: var(--azul-oscuro);
+  padding: 10px 20px;
+  z-index: 10;
+}
+
+/* ---------- Parte de arriba (título) ---------- */
+header {
+  background-color: var(--azul-suave);
+  color: var(--azul-oscuro);
+  padding: 24px 20px;
+  text-align: center;
+}
+
+/* Nombre de la escuela arriba de cada página */
+.nombre-escuela {
+  font-size: 1.75rem;   /* 28px */
+  font-weight: bold;
+  margin: 0 0 16px 0;
+}
+
+/* ---------- Menú ----------
+   En el celular: un botón de tres rayitas. Al tocarlo aparecen
+   las páginas como botones grandes, una debajo de la otra.
+   En el computador: todas las páginas en una fila (ver más abajo). */
+
+/* El botón "Menú" con las tres rayitas */
+.menu summary {
+  list-style: none;            /* Quita el triangulito que trae por defecto */
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background-color: var(--azul-oscuro);
+  color: var(--blanco);
+  font-weight: bold;
+  padding: 12px 26px;          /* Botón grande: fácil de tocar con el dedo */
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+/* Quita el triangulito también en Safari (iPhone) */
+.menu summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Las tres rayitas */
+.rayitas {
+  display: inline-block;
+  width: 30px;
+}
+.rayitas span {
+  display: block;
+  height: 4px;
+  margin: 5px 0;
+  background-color: var(--blanco);
+  border-radius: 2px;
+  transition: transform 0.2s, opacity 0.2s; /* Movimiento suave */
+}
+
+/* Cuando el menú está abierto, las rayitas se convierten en una X */
+.menu[open] .rayitas span:nth-child(1) {
+  transform: translateY(9px) rotate(45deg);
+}
+.menu[open] .rayitas span:nth-child(2) {
+  opacity: 0;
+}
+.menu[open] .rayitas span:nth-child(3) {
+  transform: translateY(-9px) rotate(-45deg);
+}
+
+/* El botón dice "Menú" cuando está cerrado y "Cerrar" cuando está abierto */
+.texto-cerrar {
+  display: none;
+}
+.menu[open] .texto-abrir {
+  display: none;
+}
+.menu[open] .texto-cerrar {
+  display: inline;
+}
+
+/* La lista de páginas */
+nav ul {
+  list-style: none;   /* Quita los puntos de la lista */
+  margin: 16px 0 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr; /* Una página debajo de la otra */
+  gap: 10px;
+}
+
+nav a {
+  display: block;
+  background-color: var(--blanco);
+  color: var(--azul-oscuro);
+  font-weight: bold;
+  text-decoration: none;  /* Quita el subrayado */
+  padding: 14px 10px;     /* Botones altos: fáciles de tocar con el dedo */
+  border-radius: 12px;
+  border: 2px solid var(--azul-medio);
+}
+
+nav a:hover {
+  background-color: var(--azul-oscuro);
+  color: var(--blanco);
+}
+
+/* La página donde estás aparece destacada */
+nav a[aria-current="page"] {
+  background-color: var(--azul-oscuro);
+  color: var(--blanco);
+}
+
+/* ---------- Contenido principal ---------- */
+main {
+  max-width: 800px;    /* Evita líneas demasiado largas */
+  margin: 0 auto;      /* Centra el contenido */
+  padding: 20px 20px 40px 20px;
+}
+
+h1 {
+  font-size: 2.5rem;    /* 40px */
+  color: var(--azul-oscuro);
+  line-height: 1.2;
+  margin: 20px 0 10px 0;
+}
+
+h2 {
+  font-size: 2rem;      /* 32px */
+  color: var(--azul-oscuro);
+  margin: 40px 0 10px 0;
+}
+
+/* Frase corta debajo del título principal */
+.subtitulo {
+  font-size: 1.625rem;  /* 26px */
+  margin: 0 0 20px 0;
+}
+
+/* Cajas azul suave (jornadas, servicios, datos) */
+.caja {
+  background-color: var(--azul-suave);
+  border-radius: 12px;
+  padding: 16px 24px;
+  margin-bottom: 16px;
+}
+
+/* Títulos dentro de las cajas: más pequeños que los títulos de sección */
+.caja h2,
+.caja h3 {
+  font-size: 1.5rem;    /* 24px */
+  margin: 0 0 6px 0;
+  color: var(--azul-oscuro);
+}
+
+/* Texto que falta completar: se ve fácil para no olvidarlo */
+.pendiente {
+  background-color: #FFF4D6;
+  border: 2px dashed var(--amarillo);
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+/* ---------- Botones grandes ---------- */
+.boton {
+  display: inline-block;
+  background-color: var(--azul-medio);  /* El texto blanco se lee bien */
+  color: var(--blanco);
+  font-size: 1.5rem;    /* 24px */
+  font-weight: bold;
+  text-decoration: none;
+  padding: 16px 32px;
+  border-radius: 12px;
+  margin: 10px 10px 0 0;
+}
+
+.boton:hover,
+.boton:focus {
+  background-color: var(--azul-oscuro);
+}
+
+/* Botones con un dibujito (teléfono, WhatsApp) */
+.boton-icono {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.icono {
+  width: 1.2em;         /* Crece junto con la letra del botón */
+  height: 1.2em;
+}
+
+/* Botón de WhatsApp: verde oscuro para que el texto blanco se lea bien */
+.boton-whatsapp {
+  background-color: #0E6B3A;
+}
+
+.boton-whatsapp:hover,
+.boton-whatsapp:focus {
+  background-color: #08482A;
+}
+
+/* Mapa de Google Maps */
+.mapa {
+  display: block;
+  width: 100%;
+  height: 320px;
+  border: 2px solid var(--azul-suave);
+  border-radius: 12px;
+}
+
+/* ---------- Pie de página ---------- */
+footer {
+  background-color: var(--azul-oscuro);
+  color: var(--blanco);
+  padding: 30px 20px;
+  text-align: center;
+  font-size: 1.25rem;   /* 20px */
+}
+
+footer p {
+  margin: 6px 0;
+}
+
+footer a {
+  color: var(--blanco);
+}
+
+/* ---------- Menos movimiento ----------
+   Algunas personas activan "reducir movimiento" en su celular
+   (por ejemplo, porque se marean). Para ellas, sin animaciones. */
+@media (prefers-reduced-motion: reduce) {
+  .rayitas span {
+    transition: none;
+  }
+}
+
+/* ---------- Computador y tablet ----------
+   Todo lo de aquí abajo se aplica solo en pantallas anchas
+   (56.25em = 900px con la letra normal; si la persona usa letra
+   más grande, se mantiene el menú de celular, que tiene más espacio). */
+@media (min-width: 56.25em) {
+  nav ul {
+    display: flex;            /* El menú en una fila */
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 0;
+  }
+
+  /* En el computador se esconde el botón de tres rayitas
+     y las páginas se ven siempre.
+     (Si el navegador es muy antiguo, sigue mostrando el botón,
+     que funciona igual de bien.) */
+  @supports selector(::details-content) {
+    .menu summary {
+      display: none;
+    }
+    .menu::details-content {
+      content-visibility: visible;
+      display: block;
+    }
+  }
+
+  nav a {
+    padding: 10px 18px;
+  }
+
+  h1 {
+    font-size: 3rem;    /* 48px */
+  }
+}

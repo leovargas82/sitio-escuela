@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Qué hacemos | Escuela de Lenguaje Todos los Santos</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- ===== MENÚ (es igual en todas las páginas) ===== -->
+  <header>
+    <p class="nombre-escuela">Escuela de Lenguaje Todos los Santos</p>
+    <nav aria-label="Menú principal">
+      <!-- En el celular, el menú se esconde detrás del botón de tres rayitas.
+           <details> abre y cierra solo, sin programación extra. -->
+      <details class="menu">
+        <summary>
+          <span class="rayitas" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="texto-abrir">Menú</span><span class="texto-cerrar">Cerrar</span>
+        </summary>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="que-hacemos.html" aria-current="page">Qué hacemos</a></li>
+        <li><a href="equipo.html">Equipo</a></li>
+        <li><a href="admision.html">Admisión</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+      </details>
+    </nav>
+  </header>
+
+  <!-- ===== CONTENIDO DE ESTA PÁGINA ===== -->
+  <main id="contenido">
+    <h1>Qué hacemos</h1>
+    <p>
+      Ayudamos a niños y niñas de 3 años a 5 años y 6 meses a mejorar su
+      lenguaje, en un ambiente cálido y seguro.
+    </p>
+
+    <img class="ilustracion" src="imagenes/globos-dialogo.svg"
+         alt="Dibujo de dos niños conversando, con globos de diálogo que dicen ¡Hola! y A B C">
+
+    <h2>Nuestros servicios</h2>
+    <!-- Cuando confirmes los servicios, cambia cada caja por el servicio real -->
+    <div class="caja">
+      <h3>Fonoaudiología</h3>
+      <p class="pendiente">[Pendiente: confirmar y describir este servicio]</p>
+    </div>
+    <div class="caja">
+      <h3>Educadoras diferenciales</h3>
+      <p class="pendiente">[Pendiente: confirmar y describir este servicio]</p>
+    </div>
+
+    <h2>Niveles</h2>
+    <div class="caja">
+      <h3>Medio mayor</h3>
+      <p class="pendiente">[Pendiente: confirmar edades de este nivel]</p>
+    </div>
+    <div class="caja">
+      <h3>NT1 (Primer nivel de transición)</h3>
+      <p class="pendiente">[Pendiente: confirmar edades de este nivel]</p>
+    </div>
+    <div class="caja">
+      <h3>NT2 (Segundo nivel de transición)</h3>
+      <p class="pendiente">[Pendiente: confirmar edades de este nivel]</p>
+    </div>
+
+    <h2>Jornadas</h2>
+    <div class="caja"><strong>Mañana:</strong> 8:15 a 12:00 horas</div>
+    <div class="caja"><strong>Tarde:</strong> 13:30 a 17:00 horas</div>
+  </main>
+
+  <!-- ===== PIE DE PÁGINA (es igual en todas las páginas) ===== -->
+  <footer>
+    <p><strong>Escuela de Lenguaje Todos los Santos</strong></p>
+    <p>Av. Las Nieves Oriente 0700, Puente Alto</p>
+    <p>Teléfono y WhatsApp: <a href="tel:+56994502092">+56 9 9450 2092</a></p>
+    <p>Jornada mañana 8:15 a 12:00 · Jornada tarde 13:30 a 17:00</p>
+    <p><a href="contacto.html">Ver datos de contacto</a></p>
+  </footer>
+</body>
+</html>
