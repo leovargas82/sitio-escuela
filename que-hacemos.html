@@ -4,15 +4,33 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Qué hacemos | Escuela de Lenguaje Todos los Santos</title>
+  <!-- Tipografías de Google Fonts: Fredoka (títulos) y Lexend (texto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Lexend:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="estilos.css">
 </head>
 
 <body>
   <a class="saltar" href="#contenido">Saltar al contenido</a>
 
-  <!-- ===== MENÚ (es igual en todas las páginas) ===== -->
+  <!-- ===== LOGO Y MENÚ (es igual en todas las páginas) ===== -->
   <header>
-    <p class="nombre-escuela">Escuela de Lenguaje Todos los Santos</p>
+    <div class="contenedor barra">
+      <a class="marca" href="index.html">
+        <!-- Logo: tres globos de diálogo de colores -->
+        <svg viewBox="0 0 56 56" aria-hidden="true">
+          <circle cx="20" cy="22" r="15" fill="#5B3E96"/>
+          <path d="M10 32 L6 42 L18 35 Z" fill="#5B3E96"/>
+          <circle cx="38" cy="18" r="10" fill="#FFD166"/>
+          <circle cx="40" cy="38" r="11" fill="#BDEBD9"/>
+          <circle cx="15" cy="22" r="2.5" fill="#FFFFFF"/>
+          <circle cx="21" cy="22" r="2.5" fill="#FFFFFF"/>
+          <circle cx="27" cy="22" r="2.5" fill="#FFFFFF"/>
+        </svg>
+        <span>Escuela de Lenguaje <strong>Todos los Santos</strong></span>
+      </a>
+
     <nav aria-label="Menú principal">
       <!-- En el celular, el menú se esconde detrás del botón de tres rayitas.
            <details> abre y cierra solo, sin programación extra. -->
@@ -31,6 +49,7 @@
       </ul>
       </details>
     </nav>
+    </div>
   </header>
 
   <!-- ===== CONTENIDO DE ESTA PÁGINA ===== -->
